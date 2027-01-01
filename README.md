@@ -54,7 +54,7 @@ All 22 steps with pictures are in the [beginner's guide](docs/GUIDE.md). The [pl
 
 ## This is a beta
 
-R4ND0M finished Episodes 1, 5, 7, 10, 14, 17, 18, 19 and 20 on new campaigns, each on its own, and all 20 episodes on earlier builds of the reference campaign. The game did not freeze in these sessions. Nobody has played Episodes 3, 4, 6, 8, 9, 12, 13, 15 and 16 on a new campaign yet, or the whole story in one run. Two players and a second Windows PC have not been tested. Read [what was tested, and the limits](docs/LIMITATIONS.md), and save inside the game often.
+R4ND0M finished Episodes 1, 5, 7, 10, 14, 17, 18, 19 and 20 on new campaigns, each on its own, and all 20 episodes on earlier builds of the reference campaign. The game did not freeze in the sessions on new campaigns. Nobody has played Episodes 3, 4, 6, 8, 9, 12, 13, 15 and 16 on a new campaign yet, or the whole story in one run. Two players were tried only in a short session, and a second Windows PC has not been tested. Read [what was tested, and the limits](docs/LIMITATIONS.md), and save inside the game often.
 
 ## Updates
 
