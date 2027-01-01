@@ -1,0 +1,59 @@
+name: Report a problem · الإبلاغ عن مشكلة
+description: Something does not work in the app or in a campaign. · شيء لا يعمل في التطبيق أو في حملة.
+title: "[Problem] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please do not attach the game, a BIOS, saves or log files. Log files can contain your Windows user name.
+        لا ترفق اللعبة أو BIOS أو ملفات الحفظ أو السجلات. قد تحتوي السجلات على اسم المستخدم في جهازك.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is the problem about? · ما نوع المشكلة؟
+      options:
+        - The app or the installation · التطبيق أو التثبيت
+        - The game stops or freezes · تتوقف اللعبة أو تتجمّد
+        - The game is slow · اللعبة بطيئة
+        - An enemy that I cannot reach · عدو لا أستطيع الوصول إليه
+        - The story does not continue · القصة لا تكمل
+        - Saves or resume · الحفظ أو الاستئناف
+        - Something else · شيء آخر
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version · إصدار التطبيق
+      placeholder: 1.1.0 Public Beta
+    validations:
+      required: true
+  - type: textarea
+    id: campaign
+    attributes:
+      label: Seed, mode and changed settings · البذرة والنمط والإعدادات التي غيّرتها
+      placeholder: TA-0123456789ABCDEF0123456789ABCDEF · Titan Apocalypse
+  - type: input
+    id: place
+    attributes:
+      label: Episode and place · الحلقة والمكان
+      placeholder: Episode 2, the arena after the first gate
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened, and how can we repeat it? · ماذا حدث، وكيف يتكرر؟
+    validations:
+      required: true
+  - type: textarea
+    id: system
+    attributes:
+      label: PCSX2 version, graphics settings and your PC · إصدار PCSX2 وإعدادات الرسومات وجهازك
+      placeholder: PCSX2 2.8.2 · Vulkan 2× · Windows 11 · processor · graphics card · speed that PCSX2 shows
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you send · قبل الإرسال
+      options:
+        - label: I use my own game disc and BIOS, and I attached neither of them, nor saves or log files. · أستخدم قرصي وBIOS جهازي، ولم أرفق أيًا منهما ولا ملفات حفظ أو سجلات.
+          required: true
