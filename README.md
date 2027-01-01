@@ -8,6 +8,8 @@ Play the 20 episodes of Crash of the Titans (PS2) with new fights every time. Ti
 
 ## [Download 1.1.0 Public Beta](https://github.com/R4nd0mIsHere/R4ND0M-Titan-Apocalypse/releases/tag/v1.1.0-beta.2)
 
+New here? The [beginner's guide](docs/GUIDE.md) explains every step from the download to your first campaign. Short answers are in [Questions and answers](docs/FAQ.md).
+
 > [!IMPORTANT]
 > The download contains the app only. It has no game, BIOS or emulator. You need your own US disc (SLUS-21583) and the BIOS of your own PS2.
 
@@ -39,6 +41,8 @@ Play the 20 episodes of Crash of the Titans (PS2) with new fights every time. Ti
 | BIOS | From your own PS2 |
 | Free space | 4 GiB for each campaign |
 
+4K and HD textures are optional. The guide also lists [what is recommended, and what has been tested](docs/GUIDE.md#what-you-need).
+
 ## Quick start
 
 1. Download `R4ND0M-1.1.0-beta.2-win-x64-player.zip` from the [release page](https://github.com/R4nd0mIsHere/R4ND0M-Titan-Apocalypse/releases/tag/v1.1.0-beta.2) and compare its SHA-256 with the value there.
@@ -46,7 +50,7 @@ Play the 20 episodes of Crash of the Titans (PS2) with new fights every time. Ti
 3. Open `Start R4ND0M.cmd`. If a runtime is missing, it shows the official link.
 4. Select your ISO file, PCSX2 and your BIOS, then press **Generate New Campaign**.
 
-The full steps are in [Installation](docs/INSTALL.md). The [player guide](docs/README-EN.md) explains every mode and option.
+All 22 steps with pictures are in the [beginner's guide](docs/GUIDE.md). The [player guide](docs/README-EN.md) explains every mode and option.
 
 ## This is a beta
 
@@ -58,7 +62,8 @@ The app can check this page for updates, but only when you ask it to or turn the
 
 ## Help
 
-- [Troubleshooting](docs/TROUBLESHOOTING.md)
+- [Beginner's guide](docs/GUIDE.md) and [Questions and answers](docs/FAQ.md)
+- [When something goes wrong](docs/GUIDE.md#when-something-goes-wrong) and the short [troubleshooting table](docs/TROUBLESHOOTING.md)
 - [Report a problem](https://github.com/R4nd0mIsHere/R4ND0M-Titan-Apocalypse/issues/new/choose). Please do not attach the game, a BIOS, saves or log files.
 - [Changelog](docs/CHANGELOG.md)
 

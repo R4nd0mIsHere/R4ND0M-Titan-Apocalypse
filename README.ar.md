@@ -10,6 +10,8 @@
 
 ## [تنزيل الإصدار ‎1.1.0 Public Beta](https://github.com/R4nd0mIsHere/R4ND0M-Titan-Apocalypse/releases/tag/v1.1.0-beta.2)
 
+هل هذه أول مرة؟ يشرح [دليل المبتدئين](docs/GUIDE-AR.md) كل خطوة من التنزيل إلى أول حملة. تجد إجابات قصيرة في [أسئلة وأجوبة](docs/FAQ-AR.md).
+
 > [!IMPORTANT]
 > يحتوي التنزيل على التطبيق فقط، ولا يحتوي على اللعبة أو BIOS أو المحاكي. تحتاج إلى قرصك الأمريكي (SLUS-21583) وملف BIOS من جهاز PS2 الخاص بك.
 
@@ -41,6 +43,8 @@
 | BIOS | من جهاز PS2 الخاص بك |
 | المساحة الفارغة | 4 جيجابايت لكل حملة |
 
+دقة 4K والخامات عالية الدقة اختيارية. يذكر الدليل أيضًا [ما نوصي به وما جُرّب](docs/GUIDE-AR.md#ما-الذي-تحتاجه).
+
 ## البداية السريعة
 
 1. نزّل الملف `R4ND0M-1.1.0-beta.2-win-x64-player.zip` من [صفحة الإصدار](https://github.com/R4nd0mIsHere/R4ND0M-Titan-Apocalypse/releases/tag/v1.1.0-beta.2) وقارن بصمته SHA-256 بالقيمة المكتوبة هناك.
@@ -48,7 +52,7 @@
 3. افتح `Start R4ND0M.cmd`. إذا نقصت بيئة تشغيل فسيعرض لك الرابط الرسمي.
 4. اختر ملف ISO ثم PCSX2 ثم BIOS، واضغط **إنشاء حملة جديدة**.
 
-الخطوات كاملة في [التثبيت](docs/INSTALL.md). يشرح [دليل اللاعب](docs/README-AR.md) كل نمط وكل خيار.
+الخطوات الـ22 كلها مع الصور في [دليل المبتدئين](docs/GUIDE-AR.md). يشرح [دليل اللاعب](docs/README-AR.md) كل نمط وكل خيار.
 
 ## هذه نسخة تجريبية
 
@@ -60,7 +64,8 @@
 
 ## المساعدة
 
-- [حل المشكلات](docs/TROUBLESHOOTING.md)
+- [دليل المبتدئين](docs/GUIDE-AR.md) و[أسئلة وأجوبة](docs/FAQ-AR.md)
+- [إذا حدثت مشكلة](docs/GUIDE-AR.md#إذا-حدثت-مشكلة) و[جدول الحلول المختصر](docs/TROUBLESHOOTING.md)
 - [الإبلاغ عن مشكلة](https://github.com/R4nd0mIsHere/R4ND0M-Titan-Apocalypse/issues/new/choose). لا ترفق اللعبة أو BIOS أو ملفات الحفظ أو السجلات.
 - [سجل التغييرات](docs/CHANGELOG.md)
 
