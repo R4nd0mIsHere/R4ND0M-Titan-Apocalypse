@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Beginner's guide · دليل المبتدئين
+    url: https://github.com/R4nd0mIsHere/R4ND0M-Titan-Apocalypse/blob/main/docs/GUIDE.md
+    about: Every step from the download to the first campaign, and what to do when something goes wrong. · كل خطوة من التنزيل إلى أول حملة، وماذا تفعل إذا حدثت مشكلة.
   - name: Troubleshooting · حل المشكلات
     url: https://github.com/R4nd0mIsHere/R4ND0M-Titan-Apocalypse/blob/main/docs/TROUBLESHOOTING.md
     about: The most common problems and their solutions. · أكثر المشكلات شيوعًا وحلولها.
