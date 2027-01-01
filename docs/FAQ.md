@@ -1,6 +1,6 @@
 # Questions and answers
 
-[العربية](FAQ-AR.md) · [Beginner's guide](GUIDE.md) · [Download](https://github.com/R4nd0mIsHere/R4ND0M-Titan-Apocalypse/releases/tag/v1.1.0-beta.2)
+[Beginner's guide](GUIDE.md) · [Download](https://github.com/R4nd0mIsHere/R4ND0M-Titan-Apocalypse/releases/tag/v1.1.0-beta.2) · [العربية](FAQ-AR.md)
 
 These answers are about version 1.1.0 Public Beta. What we have not tested is named as such.
 

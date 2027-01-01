@@ -1,6 +1,6 @@
 # Beginner's guide
 
-[العربية](GUIDE-AR.md) · [Questions and answers](FAQ.md) · [Download](https://github.com/R4nd0mIsHere/R4ND0M-Titan-Apocalypse/releases/tag/v1.1.0-beta.2)
+[Questions and answers](FAQ.md) · [Download](https://github.com/R4nd0mIsHere/R4ND0M-Titan-Apocalypse/releases/tag/v1.1.0-beta.2) · [العربية](GUIDE-AR.md)
 
 This guide goes from the download to your first campaign, one step at a time. You do not need Visual Studio or any programming knowledge. Button names are written the way they appear in the app, version 1.1.0 Public Beta.
 
